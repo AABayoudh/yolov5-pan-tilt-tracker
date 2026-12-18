@@ -1,0 +1,6 @@
+# Roboflow balloon dataset export (not included in this repo)
+train: train/images
+val: valid/images
+
+nc: 1
+names: ['balloon']
